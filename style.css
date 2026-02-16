@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e0e7ff, #f8fafc, #ecfeff);
+    color: #1f2933;
+    line-height: 1.6;
+}
+
+/* Hero */
+/*.hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e0e7ff, #f8fafc);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+*/
+.hero {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+
+
+.hero h1 {
+    font-size: 2.8rem;
+    color: #ffffff;
+}
+
+.hero p {
+    margin: 10px 0 20px;
+    color: #cbd5e1;
+}
+
+.hero-buttons a {
+    text-decoration: none;
+    margin: 0 10px;
+    padding: 10px 22px;
+    border-radius: 25px;
+    background: #2563eb;
+    color: white;
+    transition: 0.3s;
+}
+
+.hero-buttons a:hover {
+    background: #1d4ed8;
+}
+
+/* Sections */
+section {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #1e3a8a;
+}
+
+/* Skills */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    background: #e5edff;
+    color: #1e3a8a;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+/* Projects */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #1e3a8a;
+}
+
+.tech {
+    margin-top: 10px;
+    font-size: 0.85rem;
+    color: #2563eb;
+}
+
+/* Lists */
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin: 8px 0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+}
+a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+}
